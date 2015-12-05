@@ -11,10 +11,10 @@ Welcome to the DiningHouse wiki!
     # 获取商品评价
     getMealJudge/
     # 评价商品
-    judgeMeal/$
+    judgeMeal/
 ### 商品相关
     # 获取商品详情页面
-    getMealDetail
+    getMealDetail/
 ### 订单相关
     # 获取我的订单页面 未付款 配送中 待评价
     getMyBill/
