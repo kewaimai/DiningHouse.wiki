@@ -5,26 +5,19 @@ Welcome to the DiningHouse wiki!
 
  # index  首页 url
     index/
-
+### 商品评价相关
     # 获取商品的评价界面
     getJudgeMealPage/
     # 获取商品评价
     getMealJudge/
     # 评价商品
     judgeMeal/$
-
+### 商品相关
     # 获取商品详情页面
     getMealDetail
-
+### 订单相关
     # 获取我的订单页面 未付款 配送中 待评价
     getMyBill/
-
-    # 获取我的资料 、更新资料
-    getMyDetailInfoPage/
-    modifyMyDetailInfo/
-
-    # 我的钱包
-
     # 下单
     # 去下单页面
     gotoOrderPage/
@@ -34,3 +27,11 @@ Welcome to the DiningHouse wiki!
     payOrder/
     getOrder/
     ensureSend/
+
+### 个人相关
+    # 获取我的资料 、更新资料
+    getMyDetailInfoPage/
+    modifyMyDetailInfo/
+    # 我的钱包
+
+    
