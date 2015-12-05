@@ -25,7 +25,9 @@ Welcome to the DiningHouse wiki!
     createOrder/
     # 支付订单接口
     payOrder/
+    # 获取我的订单
     getOrder/
+    # 确认送达接口
     ensureSend/
 
 ### 个人相关
